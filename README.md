@@ -1,0 +1,2 @@
+# infinity-opencode
+yes!
